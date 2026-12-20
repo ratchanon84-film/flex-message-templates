@@ -7,7 +7,7 @@ The system was further developed and deployed using entirely free services, with
 
 ### Flex Message Templates
 
-Below are 4 examples of the 11 Flex Message templates developed for patient communication.
+Below are 4 examples.
 
 <p align="left">
   <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1779581774/%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B8%99%E0%B9%8C%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD_h4iu7b.png" width="48%" alt="Flex Message 1" />
