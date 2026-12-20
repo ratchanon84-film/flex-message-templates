@@ -1,10 +1,7 @@
 ## Project Background
 
-This project builds upon the hospital's existing LINE Official Account (LINE OA), following a workflow and requirements provided by a Senior Professional Nurse.
 
-Rather than introducing a completely new communication platform, the system leverages LINE, a familiar application for patients, minimizing the need for additional user training.
-
-A total of 11 Flex Message templates were developed to support communication with more than 300 patients.
+A total of 11 Flex Message templates were developed to support communication with more than **300 patients**.
 
 The system was further developed and deployed using entirely free services, with a total development budget of **0 THB**.
 
